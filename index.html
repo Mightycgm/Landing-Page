@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xeroc | Landing Page</title>
+    
+    <!-- Google Fonts: Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" data-cursor-dot></div>
+    <div class="cursor-outline" data-cursor-outline></div>
+
+    <!-- Background Elements -->
+    <div class="bg-gradient"></div>
+    <div id="particles-js"></div>
+
+    <main class="container">
+        <!-- Hero Section -->
+        <div class="hero" id="hero">
+            <h2 class="greeting">HELLO, I'M</h2>
+            <h1 class="title">Xeroc</h1>
+            <p class="subtitle">Computer Science Student & Developer</p>
+            
+            <div class="nav-grid">
+                <a href="https://mightycgm.github.io/Resume-/Resume.html" class="glass-card nav-btn">
+                    <div class="card-content">
+                        <i class="fa-solid fa-file-lines"></i>
+                        <h3>Resume</h3>
+                        <p>View my professional background</p>
+                    </div>
+                </a>
+                
+                <button class="glass-card nav-btn" id="about-btn">
+                    <div class="card-content">
+                        <i class="fa-solid fa-user-astronaut"></i>
+                        <h3>About Me</h3>
+                        <p>Discover my story and skills</p>
+                    </div>
+                </button>
+                
+                <a href="https://github.com/Mightycgm" target="_blank" rel="noopener noreferrer" class="glass-card nav-btn">
+                    <div class="card-content">
+                        <i class="fa-brands fa-github"></i>
+                        <h3>Projects</h3>
+                        <p>Explore my repositories</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <!-- About Me Modal -->
+    <div class="modal-overlay" id="about-modal">
+        <div class="modal-content glass-card">
+            <button class="close-btn" id="close-about"><i class="fa-solid fa-xmark"></i></button>
+            <h2 class="modal-title">About <span>Me</span></h2>
+            <div class="modal-body">
+                <p>Hello! I am <strong>Nachasil Naken (Fluke)</strong>, a university student at Sripatum University passionate about programming and creating modern web applications.</p>
+                <div class="skills">
+                    <span class="skill-tag">HTML</span>
+                    <span class="skill-tag">CSS</span>
+                    <span class="skill-tag">JavaScript</span>
+                    <span class="skill-tag">Python</span>
+                    <span class="skill-tag">C++</span>
+                </div>
+                <p>I am continuously learning new technologies and striving to build impactful software. Feel free to check out my Resume and Projects for more details.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <!-- Particles.js for background effect -->
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
