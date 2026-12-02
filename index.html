@@ -3,83 +3,107 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Xeroc | Landing Page</title>
-    
-    <!-- Google Fonts: Outfit -->
+    <title>Mightycgm | Landing Page</title>
+    <meta name="description" content="Mightycgm (Nachasil Naken) — Full-Stack Developer &amp; Tooling Engineer. IT Student at Sripatum University.">
+
+    <!-- Google Fonts: Outfit & JetBrains Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
-    
-    <!-- Font Awesome for Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Noto+Sans+Thai:wght@400;500;600&family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
     <link rel="stylesheet" href="index.css">
 </head>
 <body>
     <!-- Custom Cursor -->
-    <div class="cursor-dot" data-cursor-dot></div>
-    <div class="cursor-outline" data-cursor-outline></div>
+    <div class="cursor-dot" data-cursor-dot aria-hidden="true"></div>
+    <div class="cursor-outline" data-cursor-outline aria-hidden="true"></div>
 
     <!-- Background Elements -->
-    <div class="bg-gradient"></div>
-    <div id="particles-js"></div>
+    <div class="bg-gradient" aria-hidden="true"></div>
+    <div id="particles-js" aria-hidden="true"></div>
 
     <main class="container">
-        <!-- Hero Section -->
-        <div class="hero" id="hero">
-            <h2 class="greeting">HELLO, I'M</h2>
-            <h1 class="title">Xeroc</h1>
-            <p class="subtitle">Information Communication Technology Student</p>
-            
+        <section class="hero" id="hero">
+            <p class="greeting">HELLO, I'M</p>
+            <h1 class="title">Mighty<span class="accent">cgm</span></h1>
+            <p class="subtitle">Nachasil Naken · Full-Stack Developer &amp; Game/Tooling Engineer</p>
+
             <div class="nav-grid">
-                <a href="https://mightycgm.github.io/Resume-/Resume.html" class="glass-card nav-btn">
+                <a href="https://mightycgm.github.io/Mightycgm-Resume/Resume.html" class="glass-card nav-btn">
                     <div class="card-content">
                         <i class="fa-solid fa-file-lines"></i>
                         <h3>Resume</h3>
-                        <p>View my professional background</p>
+                        <p>View my 2026 background, skills &amp; experience</p>
                     </div>
                 </a>
-                
-                <button class="glass-card nav-btn" id="about-btn">
+
+                <button type="button" class="glass-card nav-btn" id="about-btn">
                     <div class="card-content">
                         <i class="fa-solid fa-user-astronaut"></i>
                         <h3>About Me</h3>
-                        <p>Discover my story and skills</p>
+                        <p>Discover my story, stack &amp; focus areas</p>
                     </div>
                 </button>
-                
+
+                <a href="https://mightycgm.github.io/Mightycgm-Utility" target="_blank" rel="noopener noreferrer" class="glass-card nav-btn">
+                    <div class="card-content">
+                        <i class="fa-solid fa-bolt"></i>
+                        <h3>UtilityHub</h3>
+                        <p>11-in-1 privacy-first browser toolkit</p>
+                    </div>
+                </a>
+
                 <a href="https://github.com/Mightycgm" target="_blank" rel="noopener noreferrer" class="glass-card nav-btn">
                     <div class="card-content">
                         <i class="fa-brands fa-github"></i>
                         <h3>Projects</h3>
-                        <p>Explore my repositories</p>
+                        <p>Minecraft mods, web apps &amp; repositories</p>
                     </div>
                 </a>
             </div>
-        </div>
+
+            <div class="quick-links">
+                <a href="https://github.com/Mightycgm/MightycgmMCMods" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-solid fa-cubes"></i> Minecraft Mods
+                </a>
+                <a href="mailto:Nachasil.naken03@gmail.com">
+                    <i class="fa-solid fa-envelope"></i> Nachasil.naken03@gmail.com
+                </a>
+                <span>
+                    <i class="fa-solid fa-location-dot"></i> Bangkok, Thailand
+                </span>
+            </div>
+        </section>
     </main>
 
     <!-- About Me Modal -->
-    <div class="modal-overlay" id="about-modal">
+    <div class="modal-overlay" id="about-modal" role="dialog" aria-modal="true" aria-labelledby="about-modal-title">
         <div class="modal-content glass-card">
-            <button class="close-btn" id="close-about"><i class="fa-solid fa-xmark"></i></button>
-            <h2 class="modal-title">About <span>Me</span></h2>
+            <button type="button" class="close-btn" id="close-about" aria-label="Close modal">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <h2 class="modal-title" id="about-modal-title">About <span>Me</span></h2>
             <div class="modal-body">
-                <p>Hello! I am <strong>Nachasil Naken (Fluke)</strong>, a university student at Sripatum University passionate about programming and creating modern web applications.</p>
+                <p>Hello! I am <strong>Nachasil Naken (Fluke / Mightycgm)</strong>, a final-year Information Technology student at <strong>Sripatum University</strong> building full-stack web apps, multi-loader Minecraft mods, and Roblox game systems.</p>
                 <div class="skills">
-                    <span class="skill-tag">HTML</span>
-                    <span class="skill-tag">CSS</span>
-                    <span class="skill-tag">JavaScript</span>
+                    <span class="skill-tag">TypeScript</span>
+                    <span class="skill-tag">Next.js 14</span>
+                    <span class="skill-tag">React</span>
+                    <span class="skill-tag">Vue.js</span>
                     <span class="skill-tag">Python</span>
-                    <span class="skill-tag">C++</span>
+                    <span class="skill-tag">Java 17/21</span>
+                    <span class="skill-tag">Luau</span>
+                    <span class="skill-tag">C#</span>
+                    <span class="skill-tag">Linux</span>
                 </div>
-                <p>I am continuously learning new technologies and striving to build impactful software. Feel free to check out my Resume and Projects for more details.</p>
+                <p>I enjoy turning complex ideas into practical tools — from client-side WASM utilities to Forge/Fabric/NeoForge game mods. Check out my Resume and GitHub for more.</p>
             </div>
         </div>
     </div>
 
-    <!-- Scripts -->
-    <!-- Particles.js for background effect -->
     <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
     <script src="script.js"></script>
 </body>
